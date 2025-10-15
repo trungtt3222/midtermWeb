@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\manage\\verifyphonenumber.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\manage\\verifyphonenumber.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\shared\\lockout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\shared\\lockout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\manage\\setpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\manage\\setpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\manage\\managelogins.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\manage\\managelogins.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\manage\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\manage\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\manage\\addphonenumber.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\manage\\addphonenumber.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\account\\verifycode.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\account\\verifycode.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|d:\\225051876-midterm\\225051876_midtern\\225051876_midtern\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3106C091-F549-4BFA-B26D-EB816434523E}|225051876_MIDTERN\\225051876_MIDTERN.csproj|solutionrelative:225051876_midtern\\controllers\\managecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SetPassword.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\SetPassword.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Manage\\SetPassword.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\SetPassword.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Manage\\SetPassword.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:57:16.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageLogins.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\ManageLogins.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Manage\\ManageLogins.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\ManageLogins.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Manage\\ManageLogins.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:57:14.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:41.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddPhoneNumber.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\AddPhoneNumber.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Manage\\AddPhoneNumber.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\AddPhoneNumber.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Manage\\AddPhoneNumber.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:38.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\Index.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Manage\\Index.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\Index.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Manage\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:31.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:25.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAD4vzYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:43:38.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VerifyPhoneNumber.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\VerifyPhoneNumber.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Manage\\VerifyPhoneNumber.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\VerifyPhoneNumber.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Manage\\VerifyPhoneNumber.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:57:19.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:15.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Lockout.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Shared\\Lockout.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Shared\\Lockout.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Shared\\Lockout.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Shared\\Lockout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:29.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:40.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VerifyCode.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Account\\VerifyCode.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Account\\VerifyCode.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Account\\VerifyCode.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Account\\VerifyCode.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:59.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Manage\\ChangePassword.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Manage\\ChangePassword.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Manage\\ChangePassword.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:36.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:28.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "225051876_MIDTERN\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T07:56:19.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ManageController.cs",
+              "DocumentMoniker": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Controllers\\ManageController.cs",
+              "RelativeDocumentMoniker": "225051876_MIDTERN\\Controllers\\ManageController.cs",
+              "ToolTip": "D:\\225051876-MIDTERM\\225051876_MIDTERN\\225051876_MIDTERN\\Controllers\\ManageController.cs",
+              "RelativeToolTip": "225051876_MIDTERN\\Controllers\\ManageController.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAswEABAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T07:52:36.989Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

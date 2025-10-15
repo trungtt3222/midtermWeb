@@ -1,0 +1,225 @@
+@{
+    Response.ContentType = "text/html; charset=utf-8";
+}
+<!doctype html>
+<html class="no-js" lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>@ViewBag.Title - Công Thức Nấu Ăn</title>
+    <meta name="description" content="@ViewBag.Description">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="~/Content/Client/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/themify-icons.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/nice-select.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/flaticon.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/gijgo.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/animate.min.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/slick.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/slicknav.css">
+    <link rel="stylesheet" href="~/Content/Client/assets/css/style.css">
+</head>
+
+<body>
+    <!-- header-start -->
+    <header>
+        <div class="header-area ">
+            <div id="sticky-header" class="main-header-area ">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-xl-3 col-lg-2">
+                            <div class="logo">
+                                <a href="@Url.Action("Index", "Home")">
+                                    <img src="~/Content/images/logo.png" alt="">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-xl-6 col-lg-7">
+                            <div class="main-menu white_text d-none d-lg-block">
+                                <nav>
+                                    <ul id="navigation">
+                                        <li><a href="@Url.Action("Index", "Home")">Trang Chủ</a></li>
+                                        <li><a href="@Url.Action("About", "Home")">Giới Thiệu</a></li>
+                                        <li><a href="@Url.Action("Index", "Home")">Công Thức</a></li>
+                                        <li><a href="@Url.Action("Contact", "Home")">Liên Hệ</a></li>
+                                        
+                                        @if (Request.IsAuthenticated && User.IsInRole("Admin"))
+                                        {
+                                            <li><a href="#">Quản Lý <i class="ti-angle-down"></i></a>
+                                                <ul class="submenu">
+                                                    <li><a href="@Url.Action("Index", "Categories")">Quản Lý Danh Mục</a></li>
+                                                    <li><a href="@Url.Action("Index", "Recipes")">Quản Lý Công Thức</a></li>
+                                                </ul>
+                                            </li>
+                                        }
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-3 d-none d-lg-block">
+                            <div class="search_icon">
+                                @Html.Partial("_LoginPartial")
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="mobile_menu d-block d-lg-none"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header-end -->
+
+    @RenderBody()
+
+    <!-- footer  -->
+    <footer class="footer">
+        <div class="footer_top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-2 col-md-6 col-lg-2">
+                        <div class="footer_widget">
+                            <h3 class="footer_title">
+                                Sản Phẩm Hàng Đầu
+                            </h3>
+                            <ul>
+                                <li><a href="#">Website Quản Lý</a></li>
+                                <li><a href="#">Quản Lý Danh Tiếng</a></li>
+                                <li><a href="#">Công Cụ Mạnh</a></li>
+                                <li><a href="#">Dịch Vụ Marketing</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-md-6 col-lg-2">
+                        <div class="footer_widget">
+                            <h3 class="footer_title">
+                                Liên Kết Nhanh
+                            </h3>
+                            <ul>
+                                <li><a href="#">Việc Làm</a></li>
+                                <li><a href="#">Tài Sản Thương Hiệu</a></li>
+                                <li><a href="#">Quan Hệ Nhà Đầu Tư</a></li>
+                                <li><a href="#">Điều Khoản Dịch Vụ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-md-6 col-lg-2">
+                        <div class="footer_widget">
+                            <h3 class="footer_title">
+                                Tính Năng
+                            </h3>
+                            <ul>
+                                <li><a href="#">Việc Làm</a></li>
+                                <li><a href="#">Tài Sản Thương Hiệu</a></li>
+                                <li><a href="#">Quan Hệ Nhà Đầu Tư</a></li>
+                                <li><a href="#">Điều Khoản Dịch Vụ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-md-6 col-lg-2">
+                        <div class="footer_widget">
+                            <h3 class="footer_title">
+                                Tài Nguyên
+                            </h3>
+                            <ul>
+                                <li><a href="#">Hướng Dẫn</a></li>
+                                <li><a href="#">Nghiên Cứu</a></li>
+                                <li><a href="#">Chuyên Gia</a></li>
+                                <li><a href="#">Đại Lý</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-md-6 col-lg-4">
+                        <div class="footer_widget">
+                            <h3 class="footer_title">
+                                Đăng Ký
+                            </h3>
+                            <p class="newsletter_text">Bạn có thể tin tưởng chúng tôi. Chúng tôi chỉ gửi ưu đãi khuyến mãi,</p>
+                            <form action="#" class="newsletter_form">
+                                <input type="text" placeholder="Nhập email của bạn">
+                                <button type="submit"> <i class="ti-arrow-right"></i> </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copy-right_text">
+            <div class="container">
+                <div class="footer_border"></div>
+                <div class="row align-items-center">
+                    <div class="col-xl-8 col-md-8">
+                        <p class="copy_right">
+                            Copyright &copy;<script>document.write(new Date().getFullYear());</script> Tất cả quyền được bảo lưu | Website Công Thức Nấu Ăn
+                        </p>
+                    </div>
+                    <div class="col-xl-4 col-md-4">
+                        <div class="socail_links">
+                            <ul>
+                                <li>
+                                    <a href="#">
+                                        <i class="ti-facebook"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="ti-twitter-alt"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa fa-dribbble"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa fa-behance"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--/ footer  -->
+
+    <!-- JS here -->
+    <script src="~/Content/Client/assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="~/Content/Client/assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="~/Content/Client/assets/js/popper.min.js"></script>
+    <script src="~/Content/Client/assets/js/bootstrap.min.js"></script>
+    <script src="~/Content/Client/assets/js/owl.carousel.min.js"></script>
+    <script src="~/Content/Client/assets/js/isotope.pkgd.min.js"></script>
+    <script src="~/Content/Client/assets/js/ajax-form.js"></script>
+    <script src="~/Content/Client/assets/js/waypoints.min.js"></script>
+    <script src="~/Content/Client/assets/js/jquery.counterup.min.js"></script>
+    <script src="~/Content/Client/assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="~/Content/Client/assets/js/scrollIt.js"></script>
+    <script src="~/Content/Client/assets/js/jquery.scrollUp.min.js"></script>
+    <script src="~/Content/Client/assets/js/wow.min.js"></script>
+    <script src="~/Content/Client/assets/js/nice-select.min.js"></script>
+    <script src="~/Content/Client/assets/js/jquery.slicknav.min.js"></script>
+    <script src="~/Content/Client/assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="~/Content/Client/assets/js/plugins.js"></script>
+    <script src="~/Content/Client/assets/js/gijgo.min.js"></script>
+    <script src="~/Content/Client/assets/js/contact.js"></script>
+    <script src="~/Content/Client/assets/js/jquery.ajaxchimp.min.js"></script>
+    <script src="~/Content/Client/assets/js/jquery.form.js"></script>
+    <script src="~/Content/Client/assets/js/jquery.validate.min.js"></script>
+    <script src="~/Content/Client/assets/js/mail-script.js"></script>
+    <script src="~/Content/Client/assets/js/main.js"></script>
+    
+    @RenderSection("scripts", required: false)
+</body>
+
+</html>

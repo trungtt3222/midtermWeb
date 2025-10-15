@@ -1,0 +1,114 @@
+@model _225051876_MIDTERN.Models.Recipe
+
+@{
+    ViewBag.Title = Model.Title;
+    ViewBag.Description = Model.Description;
+    Layout = "~/Views/Shared/_ClientLayout.cshtml";
+}
+
+<!-- bradcam_area  -->
+<div class="bradcam_area bradcam_bg_1">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-12">
+                <div class="bradcam_text text-center">
+                    <h3>@Model.Title</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /bradcam_area  -->
+
+<div class="recepie_details_area">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-xl-6 col-md-6">
+                <div class="recepies_thumb">
+                    <img src="@Url.Content(Model.ImageUrl)" alt="@Model.Title">
+                </div>
+            </div>
+            <div class="col-xl-6 col-md-6">
+                <div class="recepies_info">
+                    <h3>@Model.Title</h3>
+                    <p>@Model.Description</p>
+
+                    <div class="resepies_details">
+                        <ul>
+                            <li><p><strong>Đánh giá</strong> : <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i> </p></li>
+                            <li><p><strong>Thời gian</strong> : @Model.TimeNeeded </p></li>
+                            <li><p><strong>Danh mục</strong> : @Model.Category.Name </p></li>
+                            <li><p><strong>Tags</strong> : @Model.Category.Name, @Model.Title </p></li>
+                        </ul>
+                    </div>
+                    <div class="links">
+                        <a href="#"> <i class="fa fa-facebook"></i> </a>
+                        <a href="#"> <i class="fa fa-twitter"></i> </a>
+                        <a href="#"> <i class="fa fa-linkedin"></i> </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xl-12">
+                <div class="recepies_text">
+                    <h3>Nguyên Liệu</h3>
+                    <p>@Html.Raw(Model.Ingredients.Replace("\n", "<br/>"))</p>
+                    
+                    <h3>Cách Làm</h3>
+                    <p>@Html.Raw(Model.Steps.Replace("\n", "<br/>"))</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- recepie_area_start  -->
+<div class="recepie_area inc_padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-12">
+                <div class="section_title text-center mb-50">
+                    <h3>Công Thức Liên Quan</h3>
+                    <p>Khám phá thêm những công thức khác</p>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xl-4 col-lg-4 col-md-6">
+                <div class="single_recepie text-center">
+                    <div class="recepie_thumb">
+                        <img src="~/Content/images/recepie/recpie_1.png" alt="">
+                    </div>
+                    <h3>Egg Manchurian</h3>
+                    <span>Appetizer</span>
+                    <p>Time Needs: 30 Mins</p>
+                    <a href="#" class="line_btn">View Full Recipe</a>
+                </div>
+            </div>
+            <div class="col-xl-4 col-lg-4 col-md-6">
+                <div class="single_recepie text-center">
+                    <div class="recepie_thumb">
+                        <img src="~/Content/images/recepie/recpie_2.png" alt="">
+                    </div>
+                    <h3>Pure Vegetable Bowl</h3>
+                    <span>Appetizer</span>
+                    <p>Time Needs: 30 Mins</p>
+                    <a href="#" class="line_btn">View Full Recipe</a>
+                </div>
+            </div>
+            <div class="col-xl-4 col-lg-4 col-md-6">
+                <div class="single_recepie text-center">
+                    <div class="recepie_thumb">
+                        <img src="~/Content/images/recepie/recpie_3.png" alt="">
+                    </div>
+                    <h3>Egg Masala Ramen</h3>
+                    <span>Appetizer</span>
+                    <p>Time Needs: 30 Mins</p>
+                    <a href="#" class="line_btn">View Full Recipe</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /recepie_area_start  -->

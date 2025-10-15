@@ -1,0 +1,57 @@
+@model _225051876_MIDTERN.Models.Category
+
+@{
+    ViewBag.Title = "Chi Tiết Danh Mục";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Chi Tiết Danh Mục</h2>
+
+<div>
+    <h4>@Model.Name</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Name)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Name)
+        </dd>
+
+        <dt>
+            Số lượng công thức
+        </dt>
+
+        <dd>
+            @(Model.Recipes != null ? Model.Recipes.Count : 0)
+        </dd>
+    </dl>
+</div>
+
+@if (Model.Recipes != null && Model.Recipes.Any())
+{
+    <h4>Các công thức trong danh mục này:</h4>
+    <table class="table table-striped">
+        <tr>
+            <th>Tên công thức</th>
+            <th>Thời gian</th>
+            <th>Thao tác</th>
+        </tr>
+        @foreach (var recipe in Model.Recipes)
+        {
+            <tr>
+                <td>@recipe.Title</td>
+                <td>@recipe.TimeNeeded</td>
+                <td>
+                    @Html.ActionLink("Xem", "Details", "Recipes", new { id = recipe.Id }, new { @class = "btn btn-info btn-sm" })
+                </td>
+            </tr>
+        }
+    </table>
+}
+
+<p>
+    @Html.ActionLink("Sửa", "Edit", new { id = Model.Id }, new { @class = "btn btn-warning" }) |
+    @Html.ActionLink("Quay lại danh sách", "Index", null, new { @class = "btn btn-default" })
+</p>

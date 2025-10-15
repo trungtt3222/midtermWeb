@@ -1,0 +1,42 @@
+﻿@model _225051876_MIDTERN.Models.RegisterViewModel
+
+@{
+    ViewBag.Title = "Đăng Ký Admin";
+    Layout = "~/Views/Shared/_AdminAuthLayout.cshtml";
+}
+
+<a href="@Url.Action("Index", "Home")" class="text-nowrap logo-img text-center d-block py-3 w-100">
+    <img src="~/Content/Admin/assets/images/logos/logo.svg" alt="">
+</a>
+<p class="text-center">Đăng Ký Tài Khoản Admin</p>
+
+@using (Html.BeginForm("Register", "Account", FormMethod.Post, new { @class = "form-horizontal", role = "form" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary("", new { @class = "text-danger" })
+    
+    <div class="mb-3">
+        @Html.LabelFor(m => m.Email, new { @class = "form-label" })
+        @Html.TextBoxFor(m => m.Email, new { @class = "form-control", @type = "email" })
+        @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+    </div>
+    
+    <div class="mb-3">
+        @Html.LabelFor(m => m.Password, new { @class = "form-label" })
+        @Html.PasswordFor(m => m.Password, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger" })
+    </div>
+    
+    <div class="mb-4">
+        @Html.LabelFor(m => m.ConfirmPassword, new { @class = "form-label" })
+        @Html.PasswordFor(m => m.ConfirmPassword, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.ConfirmPassword, "", new { @class = "text-danger" })
+    </div>
+    
+    <button type="submit" class="btn btn-primary w-100 py-8 fs-4 mb-4 rounded-2">Đăng Ký</button>
+    
+    <div class="d-flex align-items-center justify-content-center">
+        <p class="fs-4 mb-0 fw-bold">Đã có tài khoản?</p>
+        <a class="text-primary fw-bold ms-2" href="@Url.Action("Login", "Account")">Đăng nhập</a>
+    </div>
+}
